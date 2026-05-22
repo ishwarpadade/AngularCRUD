@@ -1,0 +1,100 @@
+{
+  "creditcards":[
+      {
+          "id":1,
+          "cardName" : "Platinum Card",
+          "bankName" : "Bank Of India",
+          "description" : "This is Platinum BOI card",
+          "maxCredit": "8000",
+          "activate":true,
+          "annualFee":0,
+          "interestRate":13.5,
+          "introOffer":200,
+          "recommendedCreditScore":"600-800",
+          "numberOfApplications":40,
+          "createdDate" : "28-08-2023",
+          "termsAndConditions":"Conditions are applicable"
+          
+      },
+      {
+          "id":2,
+          "cardName" : "Platinum Card",
+          "bankName" : "Bank Of India",
+          "description" : "This is Platinum BOI card",
+          "maxCredit": "8000",
+          "activate":true,
+          "annualFee":0,
+          "interestRate":13.5,
+          "introOffer":200,
+          "recommendedCreditScore":"600-800",
+          "numberOfApplications":40,
+          "createdDate" : "28-08-2023",
+          "termsAndConditions":"Conditions are applicable"
+          
+      },
+      {
+          "id":3,
+          "cardName" : "Platinum Card",
+          "bankName" : "Bank Of India",
+          "description" : "This is Platinum BOI card",
+          "maxCredit": "8000",
+          "activate":true,
+          "annualFee":0,
+          "interestRate":13.5,
+          "introOffer":200,
+          "recommendedCreditScore":"600-800",
+          "numberOfApplications":40,
+          "createdDate" : "28-08-2023",
+          "termsAndConditions":"Conditions are applicable"
+          
+      },
+      {
+          "id":4,
+          "cardName" : "Platinum Card",
+          "bankName" : "Bank Of India",
+          "description" : "This is Platinum BOI card",
+          "maxCredit": "8000",
+          "activate":true,
+          "annualFee":0,
+          "interestRate":13.5,
+          "introOffer":200,
+          "recommendedCreditScore":"600-800",
+          "numberOfApplications":40,
+          "createdDate" : "28-08-2023",
+          "termsAndConditions":"Conditions are applicable"
+          
+      },
+      {
+          "id":5,
+          "cardName" : "Platinum Card",
+          "bankName" : "Bank Of India",
+          "description" : "This is Platinum BOI card",
+          "maxCredit": "8000",
+          "activate":true,
+          "annualFee":0,
+          "interestRate":13.5,
+          "introOffer":200,
+          "recommendedCreditScore":"600-800",
+          "numberOfApplications":40,
+          "createdDate" : "28-08-2023",
+          "termsAndConditions":"Conditions are applicable"
+          
+      },
+      {
+          "id":6,
+          "cardName" : "Platinum Card",
+          "bankName" : "Bank Of India",
+          "description" : "This is Platinum BOI card",
+          "maxCredit": "8000",
+          "activate":true,
+          "annualFee":0,
+          "interestRate":13.5,
+          "introOffer":200,
+          "recommendedCreditScore":"600-800",
+          "numberOfApplications":40,
+          "createdDate" : "28-08-2023",
+          "termsAndConditions":"Conditions are applicable"
+          
+      }
+  ]
+}

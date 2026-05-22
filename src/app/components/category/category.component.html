@@ -1,0 +1,22 @@
+<section class="section-card panel-card category-shell">
+  <div class="section-header">
+    <div>
+      <span class="eyebrow">Category</span>
+      <h2>Manage categories</h2>
+      <p>Keep your category setup aligned with the same UI style.</p>
+    </div>
+  </div>
+
+  <form [formGroup]="categoryForm" class="category-form">
+    <div class="form-group">
+      <label for="txtName">Category Name</label>
+      <input type="text" class="form-control" id="txtName" placeholder="Name of Category" formControlName="name" [(ngModel)]="test">
+      <span class="text-muted">{{ test }}</span>
+    </div>
+
+    <div class="form-group">
+      <label for="txtDescription">Description</label>
+      <input type="text" class="form-control" id="txtDescription" placeholder="Category Description" formControlName="description">
+    </div>
+  </form>
+</section>

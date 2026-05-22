@@ -1,0 +1,29 @@
+<section class="section-card cards-section">
+  <div class="cards-header">
+    <div>
+      <span class="eyebrow">Products</span>
+      <h2>{{ title }}</h2>
+      <p class="text-muted">Browse your product inventory with a clean card layout.</p>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-12 col-sm-6 col-md-4 col-xl-3" *ngFor="let prod of ProductList | async">
+      <article class="product-card">
+        <img [src]="pImage" alt="Product image" class="product-image" />
+        <div class="product-body">
+          <h3>{{ prod.name }}</h3>
+          <p class="product-description">{{ prod.description }}</p>
+          <div class="product-meta">
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <span class="price">Rs. {{ prod.price }}</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,18 @@
+<div class="topDiv">
+<div class="container">
+    <div class="header">
+      <h1><span class="l">L</span>OGIN</h1>
+    </div>
+    <form>
+      <label>Username</label>
+      <input type="text" class="inp" name="uname" [(ngModel)]="loginObj.username" required>
+      <label>Password</label>
+      <input type="password" class="inp" name="psw" [(ngModel)]="loginObj.password" required>
+      <button type="submit" (click)="Login()">Enter</button>
+    </form>
+    <div class="signup">
+      <b>Don't have account?</b>
+      <a href="#">Sign up</a>
+    </div>
+  </div>
+</div>

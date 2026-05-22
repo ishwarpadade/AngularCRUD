@@ -1,0 +1,87 @@
+<section class="section-card panel-card">
+  <div class="section-header">
+    <div>
+      <span class="eyebrow">Product Form</span>
+      <h2>Manage your inventory</h2>
+      <p>Use the unified form to create or update products.</p>
+    </div>
+  </div>
+
+  <form [formGroup]="productForm" class="product-form">
+    <div class="form-row">
+      <div class="form-group">
+        <label for="txtName">Product Name</label>
+        <input type="text" id="txtName" class="form-control" placeholder="Name of Product" formControlName="name">
+      </div>
+      <div class="form-group">
+        <label for="txtPrice">Product Cost</label>
+        <input type="text" id="txtPrice" class="form-control" placeholder="Price of Product" formControlName="price">
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="txtDescription">Product Description</label>
+        <input type="text" id="txtDescription" class="form-control" placeholder="Product Description" formControlName="description">
+      </div>
+      <div class="form-group">
+        <label for="txtStock">Stock Available</label>
+        <input type="text" id="txtStock" class="form-control" placeholder="Stock Available" formControlName="stock">
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group full-width">
+        <label for="categorySelect">Category</label>
+        <select id="categorySelect" formControlName="categoryId" class="form-control">
+          <option disabled selected value="undefined">Select an option</option>
+          <option *ngFor="let cat of CategoryList | async" [value]="cat.categoryId">{{ cat.categoryName }}</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button type="button" class="btn btn-primary" (click)="PostProduct()">Submit</button>
+      <button type="button" class="btn btn-secondary" (click)="ClearForm()">Clear</button>
+    </div>
+  </form>
+</section>
+
+<section class="section-card table-card mt-4">
+  <div class="section-header">
+    <div>
+      <span class="eyebrow">Product List</span>
+      <h2>Current inventory</h2>
+    </div>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table align-middle mb-0">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Product Name</th>
+          <th>Description</th>
+          <th>Cost</th>
+          <th>Stock</th>
+          <th>Category</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let prd of ProductList | async; index as i">
+          <th scope="row">{{ i + 1 }}</th>
+          <td>{{ prd.name }}</td>
+          <td>{{ prd.description }}</td>
+          <td>{{ prd.price }}</td>
+          <td>{{ prd.stock }}</td>
+          <td>{{ prd.categoryId }}</td>
+          <td>
+            <button type="button" class="btn btn-secondary">Edit</button>
+            <button type="button" class="btn btn-secondary" (click)="DeleteProduct(prd.id)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>

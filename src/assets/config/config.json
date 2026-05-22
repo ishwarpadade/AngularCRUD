@@ -1,0 +1,6 @@
+{
+    "apiServer": {
+      "url": "https://localhost:44361/api",
+      "version": "v1"
+    }
+}

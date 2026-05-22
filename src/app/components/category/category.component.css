@@ -1,0 +1,24 @@
+.category-shell {
+  padding: 1.5rem;
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1.5rem;
+}
+
+.category-form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.category-form .form-group {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.category-form label {
+  font-weight: 600;
+}
